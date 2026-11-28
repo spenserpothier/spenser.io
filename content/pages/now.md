@@ -26,8 +26,8 @@ Greater Seattle area. I observe the [Pacific time zone](https://time.is/Seattle)
 
 ## What I'm Doing Now
 
-Perfecting my [mobile work setup](/posts/mobile-tech-setup.html).
-Learning how to use [Blender](https://www.blender.org/).
+Perfecting my [mobile work setup](/posts/mobile-tech-setup.html).  
+Learning how to use [Blender](https://www.blender.org/) and [Godot](https://godotengine.org/).  
 Camping adventures.
 
 ## What is on my backlog
