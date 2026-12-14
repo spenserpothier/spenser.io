@@ -12,7 +12,7 @@ sharingLinks: false
 showBreadcrumbs: false
 ---
 
-As of 2026-03-31, here is how I've used generative AI/LLM tools.
+As of 2026-12-14, here is how I've used generative AI/LLM tools.
 
 ---
 
